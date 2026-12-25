@@ -273,7 +273,8 @@ For errors Angular catches before they reach the global listeners, register
 `createAngularChunkErrorHandler()` from `chunk-reload/angular` as an
 `ErrorHandler` provider. It shares the one-reload guard and passes unrecovered
 errors to `onError` (defaults to `console.error`). See the
-[Angular provider recipe](docs/framework-recipes.md#angular) for setup.
+[Angular guide](docs/angular.md) for standalone and NgModule setup, deploy
+IDs, SSR and recovery testing.
 
 See the [framework recipes](docs/framework-recipes.md) for Next.js, Vue 3, Nuxt, SvelteKit and Angular.
 
